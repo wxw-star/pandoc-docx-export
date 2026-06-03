@@ -1,0 +1,3 @@
+display_name: Pandoc DOCX Export
+short_description: Markdown to Word with equations
+default_prompt: Create a polished Word DOCX from Markdown with LaTeX equations using Pandoc.
